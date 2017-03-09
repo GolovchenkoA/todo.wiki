@@ -29,6 +29,9 @@ http://androidstudio2.blogspot.com/2014/08/caused-by-javalangnoclassdeffounderro
 I think couse problem becouse i have installed java 8, whitch incompatibile with groovy 2
 
 
+
+
+
 My Workaround:
 1. Download and install jdk1.7.0_80
 2. Execute with jdk 7
